@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luisa Gomes | Contato</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa
+, #c3cfe2
+);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  color: #333;
+}
+.container {
+  text-align: center;
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  max-width: 400px;
+  width: 90%;
+}
+h1 {
+  margin-bottom: 10px;
+  font-size: 28px;
+  color: #222;
+}
+p {
+  margin-bottom: 30px;
+  font-size: 16px;
+  color: #555;
+}
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 14px 0;
+  margin: 10px 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+.whatsapp {
+  background-color: #25D366
+;
+}
+.instagram {
+  background: linear-gradient(45deg, #f09433
+, #e6683c
+, #dc2743
+, #cc2366
+, #bc1888
+);
+}
+.maps {
+  background-color: #DB4437
+;
+}
+.button i {
+  margin-right: 10px;
+  font-size: 22px;
+}
+@media (max-width: 480px) {
+  h1 { font-size: 24px; }
+  .button { font-size: 16px; }
+}
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Luisa Gomes</h1>
+    <p>Entre em contato</p>
+    <a class="button whatsapp" href="https://wa.me/5575981654942" target="_blank">
+      <i class="fab fa-whatsapp"></i> WhatsApp
+    </a>
+    <a class="button instagram" href="https://www.instagram.com/advocaciabastoss/" target="_blank">
+      <i class="fab fa-instagram"></i> Instagram
+    </a>
+    <a class="button maps" href="https://maps.app.goo.gl/wxnXjY4y5eMAjdDm9?g_st=iw" target="_blank">
+      <i class="fas fa-map-marker-alt"></i> Localização
+    </a>
+  </div>
+</body>
+</html>
